@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Factory-to-Farmers</title>
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: #f3f4f6; }
+    .sidebar { width: 220px; height: 100vh; background: #1E3A8A; color: #fff; position: fixed; padding: 20px; }
+    .sidebar h2 { text-align: center; margin-bottom: 30px; }
+    .sidebar a { display: block; color: #fff; text-decoration: none; padding: 10px 0; margin: 5px 0; border-radius: 5px; }
+    .sidebar a:hover { background: rgba(255,255,255,0.2); }
+    .main { margin-left: 240px; padding: 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; }
+    .card { background: #fff; border-radius: 10px; padding: 20px; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .btn { background: #1E3A8A; color: #fff; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <a href="#">👥 Manage Users</a>
+    <a href="#">📊 View Reports</a>
+    <a href="#">⚙️ System Settings</a>
+  </div>
+  <div class="main">
+    <div class="topbar">
+      <h1>Welcome, Admin</h1>
+      <button class="btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="card">
+      <h2>Recent User Registrations</h2>
+      <table style="width:100%; border-collapse:collapse;">
+        <tr style="background:#eee;"><th>Name</th><th>Email</th><th>Role</th><th>Action</th></tr>
+        <tr><td>Farmer A</td><td>farmera@f2f.com</td><td>Farmer</td><td><button class="btn">Approve</button></td></tr>
+        <tr><td>Factory B</td><td>factoryb@f2f.com</td><td>Factory</td><td><button class="btn">Approve</button></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    function logout(){ window.location.href = "factory-login.html"; }
+  </script>
+</body>
+</html>

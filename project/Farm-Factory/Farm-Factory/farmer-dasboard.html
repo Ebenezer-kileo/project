@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Dashboard | Factory-to-Farmers</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: #f8fff8; }
+    .sidebar { width: 220px; height: 100vh; background: #228B22; color: #fff; position: fixed; padding: 20px; }
+    .sidebar h2 { text-align: center; margin-bottom: 30px; }
+    .sidebar a { display: block; color: #fff; text-decoration: none; padding: 10px 0; margin: 5px 0; border-radius: 5px; }
+    .sidebar a:hover { background: rgba(255,255,255,0.2); }
+    .main { margin-left: 240px; padding: 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; }
+    .card { background: #fff; border-radius: 10px; padding: 20px; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .btn { background: #228B22; color: #fff; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Farmer Panel</h2>
+    <a href="#">🌾 My Produce</a>
+    <a href="#">📦 Factory Requests</a>
+    <a href="#">💬 Messages</a>
+    <a href="#">⚙️ Settings</a>
+  </div>
+  <div class="main">
+    <div class="topbar">
+      <h1>Welcome, Farmer</h1>
+      <button class="btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="card">
+      <h2>Post New Produce</h2>
+      <input type="text" placeholder="Crop name" style="padding:8px; width:200px;">
+      <input type="number" placeholder="Quantity (kg)" style="padding:8px; width:200px;">
+      <button class="btn">Add Produce</button>
+    </div>
+
+    <div class="card">
+      <h2>Active Factory Requests</h2>
+      <table style="width:100%; border-collapse:collapse;">
+        <tr style="background:#eee;"><th>Factory</th><th>Material</th><th>Quantity</th><th>Action</th></tr>
+        <tr><td>SunOil Ltd</td><td>Sunflower Seeds</td><td>5000kg</td><td><button class="btn">Contact</button></td></tr>
+        <tr><td>GrainPro</td><td>Maize</td><td>8000kg</td><td><button class="btn">Contact</button></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    function logout(){ window.location.href = "factory-login.html"; }
+  </script>
+</body>
+</html>

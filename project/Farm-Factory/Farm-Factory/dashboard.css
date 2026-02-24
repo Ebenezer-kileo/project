@@ -1,0 +1,214 @@
+/* 🌿 Animated gradient background for dashboard */
+.bg-anim {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(-45deg, #bff5bf, #dfffe0, #a9efb1, #c8ffc9);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  overflow: hidden;
+  z-index: -2;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🍃 Multiple floating leaves */
+.bg-anim span {
+  position: absolute;
+  display: block;
+  color: #3b7f3b;
+  font-size: 2rem;
+  opacity: 0.2;
+  animation: float linear infinite;
+}
+
+.bg-anim span:nth-child(1) { left: 10%; animation-duration: 10s; animation-delay: 0s; font-size: 1.6rem; }
+.bg-anim span:nth-child(2) { left: 20%; animation-duration: 12s; animation-delay: 2s; font-size: 2rem; }
+.bg-anim span:nth-child(3) { left: 35%; animation-duration: 9s; animation-delay: 1s; font-size: 2.4rem; }
+.bg-anim span:nth-child(4) { left: 50%; animation-duration: 11s; animation-delay: 4s; font-size: 1.8rem; }
+.bg-anim span:nth-child(5) { left: 65%; animation-duration: 13s; animation-delay: 3s; font-size: 2.2rem; }
+.bg-anim span:nth-child(6) { left: 80%; animation-duration: 8s; animation-delay: 2s; font-size: 2rem; }
+.bg-anim span:nth-child(7) { left: 90%; animation-duration: 14s; animation-delay: 5s; font-size: 2.6rem; }
+.bg-anim span:nth-child(8) { left: 5%; animation-duration: 15s; animation-delay: 6s; font-size: 2.3rem; }
+.bg-anim span:nth-child(9) { left: 75%; animation-duration: 12s; animation-delay: 7s; font-size: 2.1rem; }
+.bg-anim span:nth-child(10) { left: 45%; animation-duration: 10s; animation-delay: 8s; font-size: 2.5rem; }
+
+@keyframes float {
+  0% { top: 110%; transform: translateX(0) rotate(0deg); }
+  100% { top: -10%; transform: translateX(-100px) rotate(360deg); }
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body {
+  background: linear-gradient(135deg, #d9f7d9, #e8ffe8);
+  display: flex;
+  color: #333;
+}
+
+
+.sidebar {
+  width: 220px; height: 100vh;
+  padding: 20px; position: fixed;
+  position: relative;
+  z-index: 1;
+  background: rgba(34, 139, 34, 0.92);
+  backdrop-filter: blur(5px);
+}
+
+.sidebar h2 { text-align: center; margin-bottom: 30px; }
+
+.sidebar a {
+  display: block; color: #fff; text-decoration: none;
+  padding: 10px 0; border-radius: 5px; margin: 5px 0;
+}
+
+.sidebar a:hover, .sidebar a.active {
+  background: rgba(255,255,255,0.2);
+}
+
+.main {
+  margin-left: 240px; padding: 20px; width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #228B22; color: #fff; border: none;
+  padding: 8px 16px; border-radius: 6px; cursor: pointer;
+}
+
+.card {
+  background: #fff; padding: 20px; border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px;
+}
+
+.card h2 { margin-bottom: 15px; color: #228B22; }
+
+input, select {
+  padding: 8px; border: 1px solid #ccc; border-radius: 6px;
+  margin-right: 10px; font-size: 0.9rem;
+}
+/* 🌿 Clean Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid #e5e5e5;
+  padding: 10px 12px;
+}
+
+th {
+  background-color: #228B22;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f8f5;
+}
+
+tr:hover {
+  background-color: #eaf4ea;
+  transition: 0.2s ease-in-out;
+}
+
+td button {
+  background: #228B22;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+td button:hover {
+  background: #1b6f1b;
+}
+/* 💬 Chat System Styling */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 70vh;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background: #f4fff4;
+  margin-bottom: 10px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.chat-bubble {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 15px;
+  margin: 8px 0;
+  max-width: 70%;
+  font-size: 0.95rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.chat-bubble.mine {
+  background: #228B22;
+  color: #fff;
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.chat-bubble.theirs {
+  background: #e8ffe8;
+  color: #333;
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scrollbar design for chat */
+.chat-window::-webkit-scrollbar {
+  width: 8px;
+}
+.chat-window::-webkit-scrollbar-thumb {
+  background: #9ed49e;
+  border-radius: 10px;
+}
